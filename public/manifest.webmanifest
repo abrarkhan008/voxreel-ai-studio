@@ -1,0 +1,18 @@
+{
+  "name": "VoxReel AI Studio",
+  "short_name": "VoxReel AI",
+  "description": "Pro AI Video Editor, Image-to-Action & Realistic Multilingual Girl/Boy Voices",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06070c",
+  "theme_color": "#06070c",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
